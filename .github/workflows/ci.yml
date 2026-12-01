@@ -20,7 +20,7 @@ jobs:
     - name: Install
       run: |
         # python3 -m pip install --upgrade pip
-        python3 -m pip install pebble-tool "pyOpenSSL>=26.4.0"
+        python3 -m pip install uv pebble-tool "pyOpenSSL>=26.4.0"
         pebble sdk install latest
     - name: Script
       run: |
